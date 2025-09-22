@@ -1,0 +1,27 @@
+{
+    "name": "t14d3/ssllabs-php",
+    "description": "A PHP client for the SSL Labs API (unofficial)",
+    "homepage": "https://github.com/T14D3/ssllabs-php",
+    "keywords": ["ssllabs"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "T14D3",
+            "email": "mail@t14d3.de",
+            "homepage": "https://t14d3.de"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "jms/serializer": "^3.32.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "~12.3.12"
+    },
+    "autoload": {
+        "psr-4": { "T14D3\\SSLLabs\\": "src" }
+    },
+    "autoload-dev": {
+        "psr-4": { "T14D3\\SSLLabs\\Test\\": "tests" }
+    }
+}
